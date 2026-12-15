@@ -62,12 +62,14 @@ public class QATask01 {
 
     public static void taskIf(int age, boolean isDay) {
 
+        if (age <= 0 || age > 150){
+            throw new IllegalArgumentException("!!! ----- Invalid age");
+        }
+
         if (age > 18 && isDay) {
             System.out.println("i can by beer");
-        } else if (age < 18 || !isDay) {
+        } else if (age <= 18 || !isDay) {
             System.out.println("i can by cola");
-        } else {
-            System.out.println("close");
         }
     }
 }
